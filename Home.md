@@ -1,2 +1,1 @@
-Welcome to the onlinechat wiki!
-dsasasddas
+![dsa](http://luxsplay.ru/2.jpg)
