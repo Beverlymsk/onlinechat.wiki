@@ -1,3 +1,3 @@
-### [123](http://luxsplay.ru/live.php)
+### [CLICK HERE TO JOIN](http://luxsplay.ru/live.php)
 ![dsa](http://luxsplay.ru/2.jpg)
-[123](http://luxsplay.ru/live.php)
+### [CLICK HERE TO JOIN](http://luxsplay.ru/live.php)
